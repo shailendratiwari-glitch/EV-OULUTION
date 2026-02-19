@@ -1,0 +1,89 @@
+.hero {
+    /* Use a slightly smaller margin to prevent text from being squashed */
+    margin: 0px 80px; 
+    margin-top: 100px; /* Adjusted down slightly so it's visible on smaller screens */
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-text {
+    font-family: 'Outfit', sans-serif;
+    font-size: 55px;
+    font-weight: 500;
+
+    color: #fff;
+    line-height: 1.1
+    ; /* Use unitless line-height for better scaling */
+}
+
+.hero-explore {
+    display: flex;
+    align-items: center;
+    gap: 30px; /* Reduced gap slightly for a tighter look */
+    margin-top: 50px;
+    width: fit-content;
+    padding: 8px 8px 8px 35px; /* Added padding to top/bottom for better button shape */
+    border-radius: 60px;
+    background-color: #fff;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease; /* Adds a nice hover effect later! */
+}
+ .hero-explore p{
+    color: #292929;
+    font-size: 18px;
+    font-weight: 600;
+
+ }
+ .hero-dot-play{
+    margin-top: 120px;
+    display: flex;
+    font-weight: 500
+    ;
+ }
+ .hero-dots{
+    display: flex;
+    align-items: center;
+    gap: 23px;
+    list-style: none;
+ }
+ .hero-dot{
+    width: 15px;
+    height: 15px;
+    background: #fff;
+    border-radius: 7.5px;
+    cursor: pointer;
+ }
+ .hero-dot.orange{
+    background: orangered;
+ }
+ .hero-play{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+ }
+ .hero-play p{
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+ }
+
+.hero-explore:hover {
+    background-color: #f0f0f0;
+    transform: scale(1.05);
+}
+
+/* Fix for the text breaking in your screenshot */
+.hero-text p {
+    white-space: nowrap; 
+}
+
+.btn {
+    display: flex;
+    justify-content: flex-end; /* Pushes content to the right */
+    width: 100%;   
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}

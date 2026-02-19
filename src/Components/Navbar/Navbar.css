@@ -1,0 +1,79 @@
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 120px;
+    color: white;/* 1. Global Reset - Add this at the very top of App.css or index.css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden; /* Prevents unwanted horizontal scrolling */
+}
+
+/* 2. Your Updated Nav Styles */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* Reduced margin to prevent squishing on smaller screens */
+    margin: 40px 80px; 
+    color: white;
+    /* Ensure the nav sits on top of the background */
+    position: relative; 
+    z-index: 10;
+}
+
+.nav-logo {
+    font-family: 'Outfit', sans-serif; /* Ensure Outfit is capitalized and has a fallback */
+    font-size: 42px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    font-size: 18px;
+    gap: 60px; /* Slightly reduced gap for better responsiveness */
+}
+
+.nav-menu li {
+    cursor: pointer;
+}
+
+.nav-contact {
+    border-radius: 50px;
+    padding: 10px 38px;
+    background: #fff;
+    color: #262626;
+    font-weight: 500;
+    cursor: pointer;
+}
+}
+.nav-logo{
+    font-family: outfit;
+    font-size: 42px;
+    font-weight: 500;
+
+}
+.nav-menu{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    font-size: 18px;
+    gap: 90px;
+}
+
+.nav-contact{
+border-radius: 50px ;
+padding: 10px 38px;
+background: #fff;
+color: #262626;
+}
